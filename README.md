@@ -30,6 +30,7 @@ CGPA: 9.74/10
 ## Recent GitHub Work
 
 <!-- ACTIVITY:START -->
+No recent public activity.
 <!-- ACTIVITY:END -->
 
 ## Coding Activity
