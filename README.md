@@ -30,7 +30,7 @@ CGPA: 9.74/10
 ## Recent GitHub Work
 
 <!-- ACTIVITY:START -->
-No recent public activity.
+- Pushed code to [AnamikaRaj11/bridgelabz-training](https://github.com/AnamikaRaj11/bridgelabz-training)
 <!-- ACTIVITY:END -->
 
 ## Coding Activity
