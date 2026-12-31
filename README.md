@@ -31,6 +31,7 @@ CGPA: 9.74/10
 
 <!-- ACTIVITY:START -->
 - Pushed code to [AnamikaRaj11/bridgelabz-training](https://github.com/AnamikaRaj11/bridgelabz-training)
+- Pushed code to [AnamikaRaj11/bridgelabz-training](https://github.com/AnamikaRaj11/bridgelabz-training)
 <!-- ACTIVITY:END -->
 
 ## Coding Activity
